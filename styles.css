@@ -1,0 +1,188 @@
+/* Fondo general */
+body {
+    margin: 0;
+    font-family: Arial;
+    background: black;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* FONDO ANIMADO */
+.bg-animation {
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,0,0,0.3), transparent 70%);
+    animation: moveBg 10s infinite linear;
+    z-index: -1;
+}
+
+@keyframes moveBg {
+    0% { transform: translate(-25%, -25%) rotate(0deg); }
+    100% { transform: translate(-25%, -25%) rotate(360deg); }
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 26px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #ff0000, #ff4d4d, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 10px rgba(255,0,0,0.7);
+}
+
+/* ESCUDO */
+.logo {
+    width: 90px;
+    margin-top: 10px;
+    filter: drop-shadow(0 0 10px red);
+    animation: flotar 3s ease-in-out infinite;
+    transition: 0.3s;
+}
+
+@keyframes flotar {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0); }
+}
+
+.logo:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 20px red);
+}
+
+/* MENÚ */
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    padding: 10px 20px;
+    border: 1px solid red;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: red;
+    box-shadow: 0 0 15px red;
+}
+
+/* CONTENIDO */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* CARDS */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    margin: 15px;
+    width: 30%;
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px red;
+}
+
+/* LOGIN */
+.login {
+    width: 30%;
+}
+
+/* INPUTS */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid rgba(255,0,0,0.5);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border: 1px solid red;
+    box-shadow: 0 0 10px red;
+}
+
+/* LABELS */
+label {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #ff4d4d;
+    text-shadow: 0 0 5px red, 0 0 10px rgba(255,0,0,0.5);
+}
+
+/* BOTÓN */
+button {
+    margin-top: 12px;
+    padding: 10px 25px;
+    background: transparent;
+    color: red;
+    border: 2px solid red;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: red;
+    color: white;
+    box-shadow: 0 0 20px red;
+}
+
+/* REDES SOCIALES 🔥 */
+.redes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.redes a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 10px;
+    border: 1px solid red;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.redes i {
+    margin-right: 8px;
+}
+
+.redes a:hover {
+    background: red;
+    box-shadow: 0 0 15px red;
+}
+
+/* LINKS */
+a {
+    color: #ff4d4d;
+}

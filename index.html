@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Colegio - Inicio</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- ICONOS (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- FONDO ANIMADO -->
+    <div class="bg-animation"></div>
+
+    <header>
+        <h1>INSTITUCIÓN EDUCATIVA INOCENCIO CHINCA</h1>
+        <img src="escudo.png" alt="Escudo del colegio" class="logo">
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Nosotros</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <main>
+
+        <!-- LOGIN -->
+        <section class="card login">
+            <p>Educación Formal - 2026</p>
+
+            <form onsubmit="login(event)">
+                <label>Usuario</label>
+                <input type="text" id="usuario" placeholder="Usuario">
+
+                <label>Contraseña</label>
+                <input type="password" id="password" placeholder="Contraseña">
+
+                <button type="submit">Iniciar Sesión</button>
+            </form>
+
+            <!-- CAMBIO A WHATSAPP -->
+            <p>
+                <a href="https://wa.me/573026566056" target="_blank">
+                    Olvidé mi usuario
+                </a>
+            </p>
+        </section>
+
+        <!-- REDES SOCIALES -->
+        <section class="card">
+            <h2>Redes Sociales</h2>
+
+            <div class="redes">
+                <a href="https://www.facebook.com/share/1FoMt3R9s1/?mibextid=wwXIfr"><i class="fab fa-facebook"></i> Facebook</a>
+                <a href="https://www.tiktok.com/@ie.chinca.tame?_r=1&_t=ZS-95UYgCxdrJl"><i class="fab fa-tiktok"></i> TikTok</a>
+                <a href="https://youtube.com/@iechincatame?si=Q8YDUsDDZTHivC8c"><i class="fab fa-youtube"></i> YouTube</a>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="card">
+            <h2>Contacto</h2>
+            <p>Tame - Arauca</p>
+            <button>Enviar mensaje</button>
+        </section>
+
+    </main>
+
+    <!-- 🔥 LOGIN SCRIPT -->
+    <script>
+        function login(event) {
+            event.preventDefault();
+
+            let usuario = document.getElementById("usuario").value;
+            let password = document.getElementById("password").value;
+
+            let validos = ["1","2","3","4","5","6","7","8"];
+
+            if (validos.includes(usuario) && usuario === password) {
+                localStorage.setItem("usuario", usuario);
+                window.location.href = "perfil.html";
+            } else {
+                alert("Usuario o contraseña incorrectos");
+            }
+        }
+    </script>
+
+</body>
+</html>

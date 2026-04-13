@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil del Estudiante</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- FONDO ANIMADO -->
+    <div class="bg-animation"></div>
+
+    <header>
+        <h1>PERFIL DEL ESTUDIANTE</h1>
+    </header>
+
+    <main>
+
+        <section class="card">
+
+            <h2>Información del estudiante</h2>
+
+            <p><b>Usuario:</b> <span id="usuario"></span></p>
+
+            <p><b>Su nombre es:</b> <span id="nombre"></span></p>
+
+            <p><b>Grado:</b> <span id="grado"></span></p>
+
+            <p><b>Colegio:</b> Institución Educativa Inocencio Chinca</p>
+
+            <p><b>Estado:</b> Activo</p>
+
+            <button onclick="cerrarSesion()">Cerrar sesión</button>
+
+        </section>
+
+    </main>
+
+    <script>
+        let usuario = localStorage.getItem("usuario");
+
+        // si no hay usuario, lo devuelve al login
+        if (!usuario) {
+            window.location.href = "index.html";
+        }
+
+        document.getElementById("usuario").textContent = usuario;
+
+        // nombres de ejemplo según usuario
+        let nombres = {
+            "1": "Juan Pérez",
+            "2": "María Gómez",
+            "3": "Carlos Rodríguez",
+            "4": "Sofía Martínez",
+            "5": "Luis Fernández",
+            "6": "Ana López",
+            "7": "Jorge Ramírez",
+            "8": "Valentina Torres"
+        };
+
+        document.getElementById("nombre").textContent = nombres[usuario];
+
+        document.getElementById("grado").textContent = usuario + "° grado";
+
+        function cerrarSesion() {
+            localStorage.removeItem("usuario");
+            window.location.href = "index.html";
+        }
+    </script>
+
+</body>
+</html>
